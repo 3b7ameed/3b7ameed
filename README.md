@@ -1,8 +1,10 @@
 Hi, I'm AbdelHameed 👋
 
-I'm a self-taught programmer currently learning C++ and building my programming skills through practical projects.
+I'm a self-taught programmer working towards becoming a Software Developer.
 
-My learning journey is guided by the roadmap and courses provided by Programming Advices.
+I started my programming journey with C++ through structured courses and a learning roadmap provided by Programming Advices.
+
+I believe in learning by building projects, practicing problem-solving, and continuously improving my programming skills.
 
 Currently Learning
 
@@ -11,10 +13,17 @@ Currently Learning
 - Problem Solving
 - Software Development Fundamentals
 
-Projects
+My Projects
 
-- "Rock Paper Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)
-- "Math Game" (https://github.com/3b7ameed/Math-Game)
+Project| Description
+"Rock Paper Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)| A console-based game using C++.
+"Math Game" (https://github.com/3b7ameed/Math-Game)| A console-based math quiz game.
+"Bank Management System" (https://github.com/3b7ameed/Bank-Management-System)| A banking system with client and user management.
+"ATM System" (https://github.com/3b7ameed/ATM-System)| A console-based ATM simulation.
+
+Learning Resources
+
+- "Programming Advices" (https://programmingadvices.com/) — Courses and learning roadmap.
 
 Connect with Me
 
@@ -22,4 +31,4 @@ Connect with Me
 
 ---
 
-Always learning, practicing, and improving.
+Learning, building, and improving — one project at a time.
