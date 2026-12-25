@@ -15,19 +15,23 @@ Currently Learning
 
 My Projects
 
-Project| Description
-"Rock Paper Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)| A console-based game using C++.
-"Math Game" (https://github.com/3b7ameed/Math-Game)| A console-based math quiz game.
-"Bank Management System" (https://github.com/3b7ameed/Bank-Management-System)| A banking system with client and user management.
-"ATM System" (https://github.com/3b7ameed/ATM-System)| A console-based ATM simulation.
+C++ Projects
+
+""Rock Paper Scissors" (https://img.shields.io/badge/Rock--Paper--Scissors-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)
+
+""Math Game" (https://img.shields.io/badge/Math--Game-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/3b7ameed/Math-Game)
+
+""Bank Management System" (https://img.shields.io/badge/Bank--Management--System-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/3b7ameed/Bank-Management-System)
+
+""ATM System" (https://img.shields.io/badge/ATM--System-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/3b7ameed/ATM-System)
 
 Learning Resources
 
-- "Programming Advices" (https://programmingadvices.com/) — Courses and learning roadmap.
+""Programming Advices" (https://img.shields.io/badge/Programming_Advices-Learning_Roadmap-blue?style=for-the-badge)" (https://programmingadvices.com/)
 
 Connect with Me
 
-- "LinkedIn" (https://www.linkedin.com/in/3b7ameed)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/3b7ameed)
 
 ---
 
