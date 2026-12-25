@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm AbdelHameed 👋
 
-<!--
-**3b7ameed/3b7ameed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a self-taught programmer currently learning C++ and building my programming skills through practical projects.
 
-Here are some ideas to get you started:
+My learning journey is guided by the roadmap and courses provided by Programming Advices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+
+- C++
+- Object-Oriented Programming (OOP)
+- Problem Solving
+- Software Development Fundamentals
+
+Projects
+
+- "Rock-Paper-Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)
+- "Math Game" (https://github.com/3b7ameed/Math-Game)
+
+Connect with Me
+
+- "LinkedIn" (https://www.linkedin.com/in/3b7ameed)
+
+---
+
+Always learning, practicing, and improving.
