@@ -13,7 +13,7 @@ Currently Learning
 
 Projects
 
-- "Rock-Paper-Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)
+- "Rock Paper Scissors Game" (https://github.com/3b7ameed/Rock-Paper-Scissors-Game)
 - "Math Game" (https://github.com/3b7ameed/Math-Game)
 
 Connect with Me
